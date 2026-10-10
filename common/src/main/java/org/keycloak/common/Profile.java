@@ -200,6 +200,8 @@ public class Profile {
 
         SCIM_API("Exposes a SCIM API for managing realm resources on a per-realm basis", Type.DEFAULT),
 
+        SCIM_PROVISIONING("Provisions users and groups to external applications over SCIM", Type.EXPERIMENTAL),
+
         RESOURCE_INDICATORS("Resource Indicators for OAuth 2.0", Type.EXPERIMENTAL),
 
         TLS_HYBRID_KEY_EXCHANGE("Post-quantum hybrid key exchange for TLS connections", Type.EXPERIMENTAL),

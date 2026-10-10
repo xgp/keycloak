@@ -1,0 +1,22 @@
+<#import "/templates/guide.adoc" as tmpl>
+<#import "/templates/links.adoc" as links>
+
+<@tmpl.guide
+title="Provisioning users and groups to applications through SCIM"
+priority=145
+summary="Push the users and groups of a realm to applications that expose a SCIM 2.0 endpoint.">
+
+[[_scim_provisioning]]
+
+<#include "partials/scim-provisioning/intro.adoc">
+<#include "partials/scim-provisioning/enabling.adoc">
+<#include "partials/scim-provisioning/adding-destinations.adoc">
+<#include "partials/scim-provisioning/mapping-attributes.adoc">
+<#include "partials/scim-provisioning/provisioning-groups.adoc">
+<#include "partials/scim-provisioning/deprovisioning.adoc">
+<#include "partials/scim-provisioning/workflow-steps.adoc">
+<#include "partials/scim-provisioning/monitoring.adoc">
+<#include "partials/scim-provisioning/configuring-nodes.adoc">
+<#include "partials/scim-provisioning/limitations.adoc">
+
+</@tmpl.guide>
